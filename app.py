@@ -155,4 +155,3 @@ if st.button("🔍 CHECK SOLAR PANEL", type="primary"):
 
 st.divider()
 st.caption("ECE Project | AI-Based Solar Panel Fault Detection")
-
